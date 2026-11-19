@@ -16,8 +16,8 @@ export const AboutMeBlock = () => {
         </div>
         <div data-animate="intro">
           <Heading size="section" level={2} text="About me"/>
-          <p className="Block__body">Originally from Waterford in Ireland, I moved to Perth WA in 2010. I&apos;m a married Dad of two daughters, and when I&apos;m not at a keyboard you&apos;ll find me on the tennis court, in the gym, watching a movie or binging a TV show.</p>
-          <p>I have always loved to travel. Which is what brought me to Australia in the first place. Before permanently moving here, I explored the country on a working holiday. Since then I have visited many other adventures, including climbing the Sydney harbour bridge, sky diving and cave spelunking in New Zealand, hiked volcanoes in Indonesia and a boat ride under Niagra falls.</p>
+          <p className="Block__body">Originally from Waterford in Ireland, I moved to Perth, Western Australia, in 2010 after exploring the country on a working holiday. I&apos;m a married dad of two daughters, and when I&apos;m not at a keyboard you&apos;ll find me on the tennis court, in the gym, or watching a movie or binging a TV show.</p>
+          <p>I&apos;ve always loved to travel, from climbing the Sydney Harbour Bridge to skydiving and caving in New Zealand, hiking volcanoes in Indonesia and taking a boat ride under Niagara Falls. If you&apos;d like to talk about a project or role, get in touch.</p>
         </div>
       </div>
     </div>

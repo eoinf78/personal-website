@@ -22,7 +22,7 @@ export const HeroBlock = () => {
         <div data-animate="intro">
           <span className="HeroBlock__tag">// Senior Software Developer</span>
           <h1 className="Heading --size-hero"><span className="--highlight">Eoin Fanning</span></h1>
-          <p className="Block__body">A software developer with 15+ years building responsive, accessible and well-tested user interfaces. I specialise in React, Next.js and TypeScript, and I’m most interested in UI development, reusable component libraries and design systems that help teams ship consistent, high-quality products faster.</p>
+          <p className="Block__body">15+ years building responsive, accessible and well-tested web applications with React, Next.js and TypeScript. I specialise in reusable component libraries and design systems that help teams ship consistent, high-quality products faster.</p>
         </div>
         <div className='Block__actions' data-animate="content">
           <DownloadButton variant="primary" size="medium" fileName="EoinFanning_CV"/>
@@ -30,7 +30,7 @@ export const HeroBlock = () => {
             Get in touch
           </Button>
         </div>
-        <span data-animate="content" className="HeroBlock__fileInfo">PDF · 190kb · updated October 2026</span>
+        <span data-animate="content" className="HeroBlock__fileInfo">PDF · 100kb · updated November 2026</span>
       </div>
       {!isMobile && <div className="HeroBlock__sphere">
         <LiquidSphere/>

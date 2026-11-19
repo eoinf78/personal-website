@@ -17,12 +17,12 @@ export const KeySkills: Skill[] = [
       "Type-safe components, APIs and tooling for maintainable front end and Node code.",
   },
   {
-    name: "CSS3 / SCSS / LESS",
+    name: "CSS3 / Sass / Less",
     description:
       "Design tokens, mixins and maintainable, responsive styling systems.",
   },
   {
-    name: "Design systems",
+    name: "Design Systems",
     description:
       "Building and owning UI kits of consistent, documented components using Atomic Design.",
   },
@@ -62,16 +62,12 @@ export const skills = [
   // Testing and quality
   "Jest",
   "Cypress",
-  "Accessibility",
   "Code review",
 
   // UI, design and web fundamentals
-  "Design systems",
   "Component libraries",
   "Atomic Design",
   "Responsive design",
-  "SEO",
-  "GA4",
   "Figma",
 
   // AI
@@ -87,6 +83,11 @@ export const skills = [
   "Confluence",
   "VS Code",
   "Agile",
+  "SEO",
+  "GA4",
+
+  // AWS Services
+  "AWS S3", "AWS ECS", "AWS SES", "AWS DocumentDB", "AWS EC2", "AWS DocumentDB"
 ];
 
 export const work: WorkItem[] = [
@@ -97,7 +98,7 @@ export const work: WorkItem[] = [
     end: 'October 2026',
     summary:
       'Built client websites and internal tools with React, Next.js and the Payload headless CMS, including a Next.js and Postgres app with Microsoft Entra ID sign-in. Set up CI/CD pipelines to AWS and Vercel, and used Claude Code to speed up development.',
-    tags: ['React', 'Next.js', 'Typescript', 'Payload CMS', 'PostgreSQL', 'OAuth', 'AWS', 'Vercel'],
+    tags: ['React', 'Next.js', 'Typescript', 'Payload CMS', 'PostgreSQL', 'MongoDB', 'OAuth', 'AWS', 'Vercel'],
   },
   {
     company: 'Hatchd',
